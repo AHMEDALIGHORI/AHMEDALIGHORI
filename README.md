@@ -1,46 +1,43 @@
-<!--
-  Ahmed Ali Ghori · https://github.com/AHMEDALIGHORI
-  Custom Blender 5.1.2 Cycles 3D Hero Banner + Visual 3D Showcase + Free GitSkins Neon Telemetry
--->
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ahmed Ali Ghori</h1>
 
 <p align="center">
-  <a href="https://ahmedalighori.github.io/ahmed-ali-ghori-3d-portfolio/" title="Launch the interactive 3D Night Rooftop Portfolio">
-    <img src="./assets/hero-banner.jpg" width="100%" alt="Ahmed Ali Ghori — 3D Night Rooftop Studio rendered in Blender Cycles" />
+  <a href="https://ahmedalighori.github.io/ahmed-ali-ghori-3d-portfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Frontend+Engineer+%26+Creative+3D+Developer;React+%C2%B7+Next.js+%C2%B7+Three.js+%C2%B7+WebGL+%C2%B7+Blender;Building+Interactive+Scroll+Cinema+%26+Applied+AI;Hyderabad%2C+Sindh%2C+Pakistan+%C2%B7+Open+to+Opportunities" alt="Typing SVG" />
   </a>
 </p>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <p align="center">
   <a href="https://ahmedalighori.github.io/ahmed-ali-ghori-3d-portfolio/">
     <img src="https://img.shields.io/badge/Enter%203D%20Portfolio-Live%20WebGL-0ea5e9?style=for-the-badge&logo=threedotjs&logoColor=ffffff&labelColor=0d1117&color=0284c7" alt="3D Portfolio" />
   </a>
-  <a href="mailto:ahmedalighori9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ahmedalighori9%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=0d1117&color=0369a1" alt="Email" />
-  </a>
   <a href="https://www.linkedin.com/in/ahmed-ali-ghori-803a0916b">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=0d1117&color=0369a1" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ahmedalighori9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ahmedalighori9%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=0d1117&color=0369a1" alt="Email" />
   </a>
   <a href="https://wa.me/923368933592">
     <img src="https://img.shields.io/badge/WhatsApp-Message-0d1117?style=for-the-badge&logo=whatsapp&logoColor=38bdf8&labelColor=0d1117&color=0369a1" alt="WhatsApp" />
   </a>
-</p>
-
-<p align="center">
-  <b>Frontend Engineer · Creative 3D / WebGL Developer · Applied AI Builder</b><br />
-  <sub>BS Computer Science @ Iqra University · Hyderabad, Sindh, Pakistan (GMT+5) · Open to Internships, Junior Roles &amp; Freelance</sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=AHMEDALIGHORI&theme=neon&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=AHMEDALIGHORI&theme=neon&mode=dark" width="100%" alt="Ahmed Ali Ghori — GitSkins Hero" />
-  </picture>
+  <img src="https://komarev.com/ghpvc/?username=AHMEDALIGHORI&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-## Visual Showcase — Interactive 3D & Scroll Cinema
+## 📌 About Me
+- 💡 **Frontend Engineer & Creative 3D / WebGL Developer** from **Hyderabad, Sindh, Pakistan (GMT+5)** — crafting cinematic web interfaces, interactive 3D worlds, and applied AI applications.
+- 🎓 **BS Computer Science** @ Iqra University (`2022 – 2026`).
+- 🚀 Currently building procedural **Three.js / React Three Fiber** experiences, **GSAP** scroll cinema, and full-stack AI apps powered by **Next.js, Cloudflare Workers AI, Gemini & Supabase**.
+- 🌐 Explore my interactive 3D Night Rooftop Portfolio: **[ahmedalighori.github.io/ahmed-ali-ghori-3d-portfolio](https://ahmedalighori.github.io/ahmed-ali-ghori-3d-portfolio/)**
+- 🤝 Open to **Frontend / Creative Dev internships, junior roles** (remote or Hyderabad), and **freelance builds** for brands, startups, and studios.
 
-> Click any preview below to launch the live site.
+---
+
+## 🎬 Featured Visual Showcase — 3D & Scroll Cinema
+
+> Click any preview below to launch the live experience.
 
 <table>
   <tr>
@@ -99,36 +96,70 @@
   </tr>
 </table>
 
-### More Shipped Builds — Commercial Storefronts, 3D Cities & Applied AI
+<details>
+  <summary><b>🚀 More Shipped Builds — Applied AI, Interactive Brands &amp; 3D Worlds (Click to expand)</b></summary>
+  <br />
 
 | Project | Live / Source | Stack | What it is |
 | :--- | :--- | :--- | :--- |
+| **[WattGuard](https://github.com/AHMEDALIGHORI/wattguard)** | [Live App ↗](https://wattguard.wattguard-pk.workers.dev) | React 19 · R3F · Clerk · Supabase · CF Workers AI | Pakistan Electricity Slab & AI Energy Planner powered by Gemini. |
+| **[BATHYS MK-IV Abyssal](https://github.com/AHMEDALIGHORI/bathys)** | [Live Demo ↗](https://ahmedalighori.github.io/bathys/) | TypeScript · Blender · Three.js · Web Audio | Cinematic 3D interactive deep-sea submersible web experience. |
+| **[SIP THEORY](https://github.com/AHMEDALIGHORI/sip-theory)** | [Live Demo ↗](https://sip-theory-sandy.vercel.app) | Next.js · TypeScript · Motion | Interactive cold-beverage brand experience with Google Flow assets. |
+| **[STRIDE X](https://github.com/AHMEDALIGHORI/stride-x)** | [Source](https://github.com/AHMEDALIGHORI/stride-x) | Next.js · TypeScript · GSAP | Five colourways, five cinematic worlds — interactive sneaker experience. |
+| **[MAISON VÉRA](https://github.com/AHMEDALIGHORI/maison-vera-digital-runway)** | [Source](https://github.com/AHMEDALIGHORI/maison-vera-digital-runway) | React · GSAP · Tailwind CSS | Cinematic interactive digital fashion runway with 2K cutouts. |
+| **[Pulp Smoothie Bar](https://github.com/AHMEDALIGHORI/pulp-smoothie)** | [Source](https://github.com/AHMEDALIGHORI/pulp-smoothie) | JavaScript · WebP · Interactive UI | 5 swipeable smoothies with a 1s colour disc loader & 20 UI/UX features. |
+| **[Boca Taqueria](https://github.com/AHMEDALIGHORI/boca-taqueria)** | [Source](https://github.com/AHMEDALIGHORI/boca-taqueria) | JavaScript · Interactive Builder | Colour-shifting taco experience with Taco Lab builder & thermal receipt. |
 | **[Hyderabad City](https://github.com/AHMEDALIGHORI/hyderabad-city)** | [Source](https://github.com/AHMEDALIGHORI/hyderabad-city) | Blender · Three.js · JS | Walkable Vice City × San Andreas–inspired 3D recreation of Hyderabad, Sindh. |
 | **[BR Buds](https://github.com/AHMEDALIGHORI/br-buds)** | [Source](https://github.com/AHMEDALIGHORI/br-buds) | Next.js · R3F · GLSL · GSAP | Luxury earbud launch film built entirely in code — zero images, zero renders. |
-| **[Wok Wave](https://github.com/AHMEDALIGHORI/wok-wave)** | [wok-wave.vercel.app](https://wok-wave.vercel.app) | Next.js · TypeScript · Tailwind · Motion | Chinese restaurant storefront with scroll-driven food storytelling and menu. |
-| **[Mr. Biriyaniwala](https://github.com/AHMEDALIGHORI/mr-biriyaniwala)** | [mr-biriyaniwala.vercel.app](https://mr-biriyaniwala.vercel.app) | HTML · CSS · JS · GSAP · Node 22 | Restaurant site with customizable menu, WhatsApp order handoff &amp; table desk. |
-| **[BR-ICE](https://github.com/AHMEDALIGHORI/BR-ICE)** | [br-ice.vercel.app](https://br-ice.vercel.app) | Three.js · Scroll Motion | Animated ice cream storefront featuring an interactive 3D cone builder. |
-| **[Astra Cosmos](https://github.com/AHMEDALIGHORI/astra-cosmos)** | [astra-cosmos.vercel.app](https://astra-cosmos.vercel.app) | Three.js · WebGL · Shaders | Scroll-driven cosmic journey with procedural planets, constellations &amp; black hole. |
-| **[Nexus Spatial AI](https://github.com/AHMEDALIGHORI/nexus-spatial-ai)** | [Source](https://github.com/AHMEDALIGHORI/nexus-spatial-ai) | 3D Spatial UI · Voice · RAG | Embodied AI assistant with a 3D interface, multilingual voice &amp; local document RAG. |
+| **[Nexus Spatial AI](https://github.com/AHMEDALIGHORI/nexus-spatial-ai)** | [Source](https://github.com/AHMEDALIGHORI/nexus-spatial-ai) | 3D Spatial UI · Voice · RAG | Embodied AI assistant with a 3D interface, multilingual voice & local RAG. |
+
+</details>
 
 ---
 
-## Tech Stack & Credentials
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=AHMEDALIGHORI&theme=github-dark&mode=dark" alt="AHMEDALIGHORI's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=AHMEDALIGHORI&theme=nightowl&hide_border=true&cache_seconds=86400" alt="AHMEDALIGHORI's GitHub Streak" width="49%" />
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=38bdf8" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=ffffff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=38bdf8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Three.js-0d1117?style=flat-square&logo=threedotjs&logoColor=ffffff" alt="Three.js" />
-  <img src="https://img.shields.io/badge/WebGL_%2F_GLSL-0d1117?style=flat-square&logo=webgl&logoColor=38bdf8" alt="WebGL" />
-  <img src="https://img.shields.io/badge/Blender-0d1117?style=flat-square&logo=blender&logoColor=f97316" alt="Blender" />
-  <img src="https://img.shields.io/badge/GSAP-0d1117?style=flat-square&logo=greensock&logoColor=4ade80" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=a78bfa" alt="Vite" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=4ade80" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Snowflake-0d1117?style=flat-square&logo=snowflake&logoColor=38bdf8" alt="Snowflake" />
+  <img src="https://www.gitskins.com/api/section/stack?username=AHMEDALIGHORI&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=AHMEDALIGHORI&theme=github-dark&mode=dark" alt="Ahmed Ali Ghori's Highlighted Repositories" />
+</p>
+
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=AHMEDALIGHORI&theme=github-dark&mode=dark" alt="AHMEDALIGHORI's Activity Graph" />
+</p>
+
+---
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend & 3D / Creative Web
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg" alt="Three.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="Blender" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare Workers" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+---
+
+## 🧭 Experience, Education & Certifications
 
 <table>
   <tr>
@@ -153,65 +184,37 @@
 
 ---
 
-## Live Telemetry
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=AHMEDALIGHORI&theme=neon&mode=light" />
-    <img src="https://www.gitskins.com/api/section/projects?username=AHMEDALIGHORI&theme=neon&mode=dark" width="100%" alt="Pinned repositories" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=AHMEDALIGHORI&theme=neon&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=AHMEDALIGHORI&theme=neon&mode=dark" width="100%" alt="Live GitHub stats" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=AHMEDALIGHORI&theme=neon&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stack?username=AHMEDALIGHORI&theme=neon&mode=dark" width="100%" alt="Language stack weighted by repositories" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=AHMEDALIGHORI&theme=neon&mode=light" />
-    <img src="https://www.gitskins.com/api/section/heatmap?username=AHMEDALIGHORI&theme=neon&mode=dark" width="100%" alt="Contribution heatmap" />
-  </picture>
-</p>
+## ♟️ Off the Clock
 
 <details>
-  <summary><b>Off the clock</b> — animated auto-chess replay</summary>
+  <summary><b>Click to watch an animated auto-chess replay</b></summary>
   <br />
   <p align="center">
     <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/chess?username=AHMEDALIGHORI&theme=neon&mode=light" />
-      <img src="https://www.gitskins.com/api/section/chess?username=AHMEDALIGHORI&theme=neon&mode=dark" width="420" alt="Animated automatic chess replay" />
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/chess?username=AHMEDALIGHORI&theme=github-dark&mode=light" />
+      <img src="https://www.gitskins.com/api/section/chess?username=AHMEDALIGHORI&theme=github-dark&mode=dark" width="420" alt="Animated automatic chess replay" />
     </picture>
   </p>
 </details>
 
 ---
 
-## Let's Build Something
-
-Open to **frontend / creative-dev internships & junior roles** (remote or Hyderabad) and **freelance builds** for brands, restaurants, and startups.
-
-- **3D Portfolio:** [ahmedalighori.github.io/ahmed-ali-ghori-3d-portfolio](https://ahmedalighori.github.io/ahmed-ali-ghori-3d-portfolio/)
-- **Email:** [ahmedalighori9@gmail.com](mailto:ahmedalighori9@gmail.com)
-- **WhatsApp:** [+92 336 8933592](https://wa.me/923368933592)
-- **LinkedIn:** [linkedin.com/in/ahmed-ali-ghori-803a0916b](https://www.linkedin.com/in/ahmed-ali-ghori-803a0916b)
-
+## 🔗 Connect with Me
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=AHMEDALIGHORI&theme=neon&mode=light&style=aura" />
-    <img src="https://www.gitskins.com/api/section/social?username=AHMEDALIGHORI&theme=neon&mode=dark&style=aura" width="100%" alt="Social links row" />
-  </picture>
+  <a href="https://www.linkedin.com/in/ahmed-ali-ghori-803a0916b" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="mailto:ahmedalighori9@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="https://wa.me/923368933592" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" height="40" style="margin: 0 8px;"/></a>
+  <a href="https://github.com/AHMEDALIGHORI" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a>
 </p>
 
-<p align="center">
-  <sub>Hero rendered in Blender Cycles · Powered by WebGL &amp; GitSkins.</sub>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=AHMEDALIGHORI&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=AHMEDALIGHORI&theme=github-dark&mode=light" />
+  <img alt="github-heatmap" src="https://www.gitskins.com/api/section/heatmap?username=AHMEDALIGHORI&theme=github-dark&mode=dark" />
+</picture>
+
+<div align="center">
+  <!---->
+</div>
+
+<p align="center"><sub>Ahmed Ali Ghori · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · customized &amp; enhanced with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
